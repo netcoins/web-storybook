@@ -1,0 +1,13 @@
+import{j as r}from"./jsx-runtime-DE89ct2L.js";import{R as n}from"./index-CBDRp5SG.js";import"./iframe-A-kSCrQ_.js";import{B as s}from"./index-BYL_-8bI.js";import"./types-BTt4geaH.js";import"./theme-D-orLjha.js";import"./color-mode-QG2vxL8s.js";import"./index-BSoK-cuW.js";import"./iconBase-BODke3et.js";import"./icon-button-DGINGaMk.js";import"./button-BsU2j4Du.js";import"./factory-Cwhf09e3.js";import"./create-recipe-context-n2l-9hwS.js";import"./attr-DhmmAXiK.js";import"./spinner-atKByhki.js";import"./skeleton-CK8f3M6c.js";import"./stack-BB50bpDl.js";import"./input-group-CX15XwNQ.js";import"./input-B4Uvo6EJ.js";import"./factory-C3SLuETv.js";import"./index-DzMh4kgF.js";import"./use-field-context-C_G7Geih.js";import"./create-context-CbCkEfFG.js";import"./field-DdC_K8hI.js";import"./create-slot-recipe-context-C-2NEEB_.js";import"./icon-DwT9FmRv.js";import"./create-split-props-1H4FxmAF.js";import"./use-environment-context-C2ourbWx.js";import"./field.anatomy-BNAWhYI-.js";import"./index-pW82Y0Cx.js";try{let e=typeof window<"u"?window:typeof global<"u"?global:typeof globalThis<"u"?globalThis:typeof self<"u"?self:{},p=new e.Error().stack;p&&(e._sentryDebugIds=e._sentryDebugIds||{},e._sentryDebugIds[p]="a98ea045-f880-4a2d-a5b9-b3acc7a856a7",e._sentryDebugIdIdentifier="sentry-dbid-a98ea045-f880-4a2d-a5b9-b3acc7a856a7")}catch{}const Q={component:n},a={render:()=>r.jsx(s,{maxW:"350px",children:r.jsx(n,{label:"Label",value:"Read only value"})})},o={render:()=>r.jsx(s,{maxW:"350px",children:r.jsx(n,{label:"Label",value:"Read only value"})})},t={render:()=>r.jsx(s,{maxW:"350px",children:r.jsx(n,{value:"No label here"})})};var m,l,i;a.parameters={...a.parameters,docs:{...(m=a.parameters)==null?void 0:m.docs,source:{originalSource:`{
+  render: () => <Box maxW="350px">
+            <ReadOnly label="Label" value="Read only value" />
+        </Box>
+}`,...(i=(l=a.parameters)==null?void 0:l.docs)==null?void 0:i.source}}};var d,c,u;o.parameters={...o.parameters,docs:{...(d=o.parameters)==null?void 0:d.docs,source:{originalSource:`{
+  render: () => <Box maxW="350px">
+            <ReadOnly label="Label" value="Read only value" />
+        </Box>
+}`,...(u=(c=o.parameters)==null?void 0:c.docs)==null?void 0:u.source}}};var x,b,y;t.parameters={...t.parameters,docs:{...(x=t.parameters)==null?void 0:x.docs,source:{originalSource:`{
+  render: () => <Box maxW="350px">
+            <ReadOnly value="No label here" />
+        </Box>
+}`,...(y=(b=t.parameters)==null?void 0:b.docs)==null?void 0:y.source}}};const U=["Light","Dark","NoLabel"];export{o as Dark,a as Light,t as NoLabel,U as __namedExportsOrder,Q as default};
