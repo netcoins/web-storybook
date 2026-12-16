@@ -1,0 +1,7 @@
+import{j as t}from"./jsx-runtime-Dq3k8IFx.js";import{L as m,D as f,F as u}from"./index-DOsQGMLi.js";import"./iframe-DECdxhdP.js";import{c as g}from"./factory-CPSeDJrX.js";import"./index-BnpfvGaT.js";import"./flex-WWxQuYU-.js";import"./index-C6uGG4Sy.js";import"./index-C3KNXUF5.js";import"./create-recipe-context-CL8JRwhE.js";import"./spinner-rJLRIimf.js";try{let e=typeof window<"u"?window:typeof global<"u"?global:typeof globalThis<"u"?globalThis:typeof self<"u"?self:{},o=new e.Error().stack;o&&(e._sentryDebugIds=e._sentryDebugIds||{},e._sentryDebugIds[o]="a9cfa03b-d1bc-4f3d-89f4-4fb80989d976",e._sentryDebugIdIdentifier="sentry-dbid-a9cfa03b-d1bc-4f3d-89f4-4fb80989d976")}catch{}const l=g("div",{base:{display:"flex",alignItems:"center",justifyContent:"center"},variants:{inline:{true:{display:"inline-flex"}}}});l.displayName="Center";const h={component:m,tags:["pending"]},r={render:()=>t.jsx(l,{children:t.jsx(f,{})})},n={render:()=>t.jsx(u,{})};var s,a,d;r.parameters={...r.parameters,docs:{...(s=r.parameters)==null?void 0:s.docs,source:{originalSource:`{
+  render: () => <Center>
+            <DotTyping />
+        </Center>
+}`,...(d=(a=r.parameters)==null?void 0:a.docs)==null?void 0:d.source}}};var i,c,p;n.parameters={...n.parameters,docs:{...(i=n.parameters)==null?void 0:i.docs,source:{originalSource:`{
+  render: () => <FullScreenLoading />
+}`,...(p=(c=n.parameters)==null?void 0:c.docs)==null?void 0:p.source}}};const C=["DotsLoader","FullScreenSpinnerLoader"];export{r as DotsLoader,n as FullScreenSpinnerLoader,C as __namedExportsOrder,h as default};
