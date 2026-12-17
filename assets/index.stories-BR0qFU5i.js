@@ -1,0 +1,14 @@
+import{S as m}from"./index-DmefkJ61.js";import"./iframe-B_ToKTvH.js";import"./jsx-runtime-B0sh_iru.js";import"./index-BD5l1_tx.js";import"./types-ClgDVNRT.js";import"./index-G9cfwprV.js";import"./color-mode-DMnHw5HD.js";import"./iconBase--b2PfOw_.js";import"./icon-button-D37OOUqV.js";import"./button-RJLaNM7L.js";import"./factory-BXokE6sH.js";import"./create-recipe-context-B7ABnu1O.js";import"./attr-DhmmAXiK.js";import"./spinner-uKEuYLs-.js";import"./skeleton-BQQUV5N0.js";import"./index-DBsaqJTh.js";import"./stack-DkyCp2sB.js";import"./flex-CIOfxUJN.js";import"./icon-YuUZonvS.js";import"./index-Peqp4Q3G.js";import"./index-UqRLVU-I.js";import"./useRestrictNavigation-DGJ-G3Dn.js";import"./routes-CsLc4NpO.js";import"./selectors-D-vqHA49.js";import"./splitApi-DGGNTkbL.js";import"./config-C7BCq1T1.js";import"./stringFormatting-DCFbmVKb.js";import"./index-CyPYdXGN.js";import"./chunk-JMJ3UQ3L-x-m7mhq2.js";import"./index-CvS__qmI.js";import"./index-IUR2BxiI.js";import"./link-BE4K4DEm.js";import"./index-DSbXRJJw.js";import"./breakpoints-DMdbxsHu.js";import"./index-i_MP_m_D.js";import"./useTranslation-CHoMShJU.js";import"./context-B7WiQVkU.js";import"./index-CnkjgVzb.js";import"./apiSlice-BPV2i7VB.js";import"./apiSlice-DM5npLli.js";import"./apiSlice-knthtl3w.js";import"./index-F3aeUJF6.js";import"./portal-C_GhYU8W.js";import"./index-DzMh4kgF.js";import"./index-CGmJ3m8O.js";import"./index-Bxb31LdK.js";import"./use-environment-context-DOQKRAVF.js";import"./create-context-DcvUN-tZ.js";import"./create-slot-recipe-context-CfIS_3SW.js";import"./icons-CMiO7jXs.js";import"./index-hADJIiZ5.js";import"./index-BLVBAjsL.js";import"./index-pW82Y0Cx.js";import"./index-CAjd0yKu.js";import"./use-locale-context-DX5qJL9j.js";import"./factory-CwPxihZo.js";import"./apiSlice-BondKifj.js";import"./chart-up-JONH8RCE.js";import"./trending-up-UfCLMP7g.js";import"./grid-CqXCXqTG.js";try{let t=typeof window<"u"?window:typeof global<"u"?global:typeof globalThis<"u"?globalThis:typeof self<"u"?self:{},o=new t.Error().stack;o&&(t._sentryDebugIds=t._sentryDebugIds||{},t._sentryDebugIds[o]="62d95e5e-9e2c-45e5-901b-c7e4af3bd038",t._sentryDebugIdIdentifier="sentry-dbid-62d95e5e-9e2c-45e5-901b-c7e4af3bd038")}catch{}const ut={component:m},r={args:{breadCrumbGroup:{breadCrumbs:[{text:"First",onClick:()=>{}},{text:"Second"}]},title:"Title",subtitle:"Subtitle"}};var i,e,p;r.parameters={...r.parameters,docs:{...(i=r.parameters)==null?void 0:i.docs,source:{originalSource:`{
+  args: {
+    breadCrumbGroup: {
+      breadCrumbs: [{
+        text: "First",
+        onClick: () => {}
+      }, {
+        text: "Second"
+      }]
+    },
+    title: "Title",
+    subtitle: "Subtitle"
+  }
+}`,...(p=(e=r.parameters)==null?void 0:e.docs)==null?void 0:p.source}}};const ct=["Default"];export{r as Default,ct as __namedExportsOrder,ut as default};
