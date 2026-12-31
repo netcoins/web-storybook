@@ -1,0 +1,55 @@
+import{j as e}from"./jsx-runtime-tKJSBPf6.js";import{S as m}from"./index-DLTKluaz.js";import{r as d}from"./index-HigtaQTR.js";import{E as l}from"./index-BdnCndpI.js";import{F as C}from"./index-D9zryAY0.js";import{S as D}from"./index-rMglojH6.js";import"./iframe-DOryLiCV.js";import{B as c}from"./button-hvu8P_Tf.js";import{B as n}from"./index-B40-U7jk.js";import{T as h}from"./index-DkYfXc0y.js";import"./check-circle-oB5Akaz4.js";import"./selectors-Bx0L0owa.js";import"./splitApi-aQnxBEFe.js";import"./config-UKowl1Wf.js";import"./routes-BmKJHcKK.js";import"./stringFormatting-T-0PvLhh.js";import"./ReactIconWrapper-DpZTqPx-.js";import"./flex-CoOjiDVk.js";import"./factory-Fz8a4ae9.js";import"./icon-DBoSq1gJ.js";import"./create-recipe-context-R334ZgfS.js";import"./index-Ct9U0hVW.js";import"./useRestrictNavigation-BshONCo1.js";import"./index-D2yUZaTS.js";import"./chunk-JMJ3UQ3L-CbiygNXp.js";import"./window-Cd7RQGWf.js";import"./index-Biqj68eo.js";import"./iconBase-DvcpcSrn.js";import"./chart-up-Di5EBwTI.js";import"./index-DM5Readi.js";import"./useTranslation-CsSNlCVG.js";import"./context-BY61x3Bf.js";import"./trending-up-CSFJZF3T.js";import"./index-ClRFZBCc.js";import"./index-DnbP4oz-.js";import"./index-LTvf2jQC.js";import"./portal-BqKbQ6Ne.js";import"./index-DzMh4kgF.js";import"./index-6zXJb83q.js";import"./index-B2f4Anca.js";import"./use-environment-context-h9zxVN1G.js";import"./create-context-C6Oc0sX7.js";import"./menu-DAjKHt_r.js";import"./create-slot-recipe-context-DXfy0wFS.js";import"./icons-DMWn4b8u.js";import"./create-split-props-1H4FxmAF.js";import"./split-presence-props-DXzEKp2t.js";import"./use-presence-context-DQHQEpRP.js";import"./index-BLVBAjsL.js";import"./index-u3mNxEVI.js";import"./use-event-BhMCMvK2.js";import"./index-C3A7Sy7F.js";import"./index-pW82Y0Cx.js";import"./index-CgD3MbxH.js";import"./floating-ui.utils.dom-CngQ6us8.js";import"./index-CAjd0yKu.js";import"./use-locale-context-DbUXT9L2.js";import"./factory-BYtetPkg.js";import"./index-vD8UravH.js";import"./index.esm-C_ZE9sp5.js";import"./index-DRQ7Gl_K.js";import"./types-C60E1Aw6.js";import"./useColorFormatConverter-BzbX8Dzi.js";import"./index-CyJfPl0i.js";import"./index-BKs2YTQU.js";import"./IconWrapper-CJ57Xk47.js";import"./theme-BhbXTZGn.js";import"./color-mode-DXLW4pW4.js";import"./icon-button-BoVLJ3bO.js";import"./skeleton-C6euhc4R.js";import"./stack-CUEc_HVX.js";import"./types-7HO76V7D.js";import"./input-group-CabDrx14.js";import"./attr-DhmmAXiK.js";import"./input-BOhdU32X.js";import"./use-field-context-YIDoPIP1.js";import"./field-CSQqDlmH.js";import"./field.anatomy-BNAWhYI-.js";import"./index-BoTjNUXg.js";import"./link-CxfbSxc4.js";import"./index-CcDGWWmL.js";import"./index-0ueiILLI.js";import"./dialog-CnRA2Ik9.js";import"./render-strategy-DsLaXo-Q.js";import"./index-nvizI-3a.js";import"./index-DNUNnsZv.js";import"./useReferralUtils-BIfsfO80.js";import"./index-DgqJZuvI.js";import"./apiSlice-6UvJk0Uu.js";import"./apiSlice-CNrJbFJv.js";import"./apiSlice-B99LsV0f.js";import"./index-a0Gm1iGd.js";import"./spinner-CtVWDDnp.js";import"./apiSlice-DFPIDrLt.js";import"./table-DqFeSNeA.js";import"./image-CWG69Ljz.js";import"./h-stack-DmXNFvFT.js";import"./index-COrHLFra.js";import"./index-S3GW8K66.js";import"./index-B_FGr7Rc.js";import"./breakpoints-Cs2Nhd2-.js";import"./omit-CKMndbTo.js";import"./index-CB34HI7g.js";import"./index-CGZclsZN.js";import"./fieldset.anatomy-7xrM_rHa.js";import"./checkbox.anatomy-C7_scmHz.js";import"./index-BBNRANy8.js";import"./index-Bn_AFYQC.js";import"./index-BdPfKeWB.js";import"./useMiddleTruncatedText-dntEddXr.js";import"./index-r5k8lEyi.js";import"./v-stack-CiLoDaQk.js";import"./index-BN_Ns1jd.js";import"./index-CMKWk5_i.js";import"./use-breakpoint-DCpj3ZAI.js";import"./use-callback-ref-CjfBEOtj.js";import"./decimal-C6g1TQWS.js";import"./index-C3UplRQb.js";import"./index-DlAe571U.js";import"./index-Cwpha-Ap.js";import"./ada-DdEaAUc1.js";import"./btc-CNRURAO_.js";import"./eth-Rbed9pP_.js";import"./sol-DhXqqGh8.js";import"./useGetAssetDetails-FcEFz-tE.js";import"./apiSlice-D6hF-nec.js";import"./useRegion-D7bGZGJU.js";import"./useCryptoMedianConversion-C2bfBAa3.js";import"./selectors-B6KwOCS3.js";import"./numericalFormatting-CHKrE7V3.js";import"./currencyHelpers-hmXlWNot.js";import"./index-CJfeMSji.js";import"./index-QYrgy26P.js";import"./index-dTQ5SeJg.js";import"./index-h_KkucrG.js";import"./index-eigi9dvK.js";import"./index-Cz-ExqTw.js";import"./popover-C5cY43Th.js";import"./index-0M5sLWeu.js";import"./index-Iv738Ezu.js";import"./index-DMlBGDh8.js";import"./index-voi-OcCq.js";import"./index-DNTxxLS4.js";import"./index-WJFqG2lB.js";import"./index-BYC6hH_y.js";import"./grid-Bv7xxSyR.js";import"./index-CWEZgaUY.js";import"./index-DNY9xZRa.js";import"./useCalculateBalances-BKEw_X6t.js";import"./index-lVdSFjrx.js";import"./use-disclosure-GfEG6h2F.js";import"./format-LHfoeLyV.js";import"./dateFormating-BqeuC9rD.js";import"./index-b5Qsf-iB.js";import"./index-DCbBeenL.js";import"./index-BXsKRXHu.js";try{let t=typeof window<"u"?window:typeof global<"u"?global:typeof globalThis<"u"?globalThis:typeof self<"u"?self:{},r=new t.Error().stack;r&&(t._sentryDebugIds=t._sentryDebugIds||{},t._sentryDebugIds[r]="1521e1e7-af89-4833-97f6-1044676db7d5",t._sentryDebugIdIdentifier="sentry-dbid-1521e1e7-af89-4833-97f6-1044676db7d5")}catch{}const wr={component:m},p=()=>{const[t,r]=d.useState(!1),i=()=>r(!0),o=()=>r(!t),b=()=>{};return e.jsxs(e.Fragment,{children:[e.jsx(c,{onClick:i,"data-sentry-element":"Button","data-sentry-source-file":"index.stories.tsx",children:"Open Filter (Test Button only)"}),e.jsx(m,{name:"test",open:t,toggleSideDrawerOpen:o,size:"md",header:e.jsx(C,{title:"Filter Drawer",onClose:o,clearButtonLabel:"Clear",onClear:b}),footerButton:{children:"Apply",variant:l.PRIMARY_BLUE_OUTLINE,type:"submit",onClick:()=>{}},"data-sentry-element":"SideDrawer","data-sentry-source-file":"index.stories.tsx",children:e.jsx(n,{"data-sentry-element":"Box","data-sentry-source-file":"index.stories.tsx",children:e.jsx(h,{"data-sentry-element":"Text","data-sentry-source-file":"index.stories.tsx",children:"Custom body content goes here."})})})]})},s=()=>{const[t,r]=d.useState(!1),i=()=>r(!0),o=()=>r(!t);return e.jsxs(e.Fragment,{children:[e.jsx(c,{onClick:i,"data-sentry-element":"Button","data-sentry-source-file":"index.stories.tsx",children:"Open Standard Header"}),e.jsx(m,{name:"test2",open:t,toggleSideDrawerOpen:o,size:"md",header:e.jsx(D,{title:"Drawer Header",onClose:o,onBack:o}),footerButton:{children:"Apply Changes",variant:l.PRIMARY_BLUE_OUTLINE,type:"submit",onClick:()=>{}},"data-sentry-element":"SideDrawer","data-sentry-source-file":"index.stories.tsx",children:e.jsx(n,{"data-sentry-element":"Box","data-sentry-source-file":"index.stories.tsx",children:e.jsx(h,{"data-sentry-element":"Text","data-sentry-source-file":"index.stories.tsx",children:"Content for the drawer"})})})]})},a=()=>{const[t,r]=d.useState(!1),i=()=>r(!0),o=()=>r(!t);return e.jsxs(e.Fragment,{children:[e.jsx(c,{onClick:i,"data-sentry-element":"Button","data-sentry-source-file":"index.stories.tsx",children:"Open Standard Header"}),e.jsx(m,{name:"test2",open:t,toggleSideDrawerOpen:o,size:"md",header:e.jsx(D,{title:"Drawer Header",onClose:o,onBack:o}),footerButton:{children:"Apply Changes",variant:l.PRIMARY_BLUE_OUTLINE,type:"submit",onClick:()=>{}},"data-sentry-element":"SideDrawer","data-sentry-source-file":"index.stories.tsx",children:e.jsxs(n,{"data-sentry-element":"Box","data-sentry-source-file":"index.stories.tsx",children:[e.jsx(n,{w:"100%",h:"250px",mb:"100px",bg:"blue.100","data-sentry-element":"Box","data-sentry-source-file":"index.stories.tsx"}),e.jsx(n,{w:"100%",h:"250px",mb:"100px",bg:"blue.100","data-sentry-element":"Box","data-sentry-source-file":"index.stories.tsx"}),e.jsx(n,{w:"100%",h:"250px",bg:"blue.100","data-sentry-element":"Box","data-sentry-source-file":"index.stories.tsx"})]})})]})};var u,x,g;p.parameters={...p.parameters,docs:{...(u=p.parameters)==null?void 0:u.docs,source:{originalSource:`() => {
+  const [open, setIsOpen] = useState(false);
+  const onOpen = () => setIsOpen(true);
+  const toggleSideDrawerOpen = () => setIsOpen(!open);
+  const onClear = () => {};
+  return <>
+            <Button onClick={onOpen}>Open Filter (Test Button only)</Button>
+            <SideDrawer name="test" open={open} toggleSideDrawerOpen={toggleSideDrawerOpen} size="md" header={<FilterDrawerHeader title="Filter Drawer" onClose={toggleSideDrawerOpen} clearButtonLabel="Clear" onClear={onClear} />} footerButton={{
+      children: "Apply",
+      variant: ENUM_BUTTON_VARIANTS.PRIMARY_BLUE_OUTLINE,
+      type: "submit",
+      onClick: () => {}
+    }}>
+                <Box>
+                    <Text>Custom body content goes here.</Text>
+                </Box>
+            </SideDrawer>
+        </>;
+}`,...(g=(x=p.parameters)==null?void 0:x.docs)==null?void 0:g.source}}};var f,B,O;s.parameters={...s.parameters,docs:{...(f=s.parameters)==null?void 0:f.docs,source:{originalSource:`() => {
+  const [open, setIsOpen] = useState(false);
+  const onOpen = () => setIsOpen(true);
+  const toggleSideDrawerOpen = () => setIsOpen(!open);
+  return <>
+            <Button onClick={onOpen}>Open Standard Header</Button>
+            <SideDrawer name="test2" open={open} toggleSideDrawerOpen={toggleSideDrawerOpen} size="md" header={<StandardDrawerHeader title="Drawer Header" onClose={toggleSideDrawerOpen} onBack={toggleSideDrawerOpen} />} footerButton={{
+      children: "Apply Changes",
+      variant: ENUM_BUTTON_VARIANTS.PRIMARY_BLUE_OUTLINE,
+      type: "submit",
+      onClick: () => {}
+    }}>
+                <Box>
+                    <Text>Content for the drawer</Text>
+                </Box>
+            </SideDrawer>
+        </>;
+}`,...(O=(B=s.parameters)==null?void 0:B.docs)==null?void 0:O.source}}};var y,w,S;a.parameters={...a.parameters,docs:{...(y=a.parameters)==null?void 0:y.docs,source:{originalSource:`() => {
+  const [open, setIsOpen] = useState(false);
+  const onOpen = () => setIsOpen(true);
+  const toggleSideDrawerOpen = () => setIsOpen(!open);
+  return <>
+            <Button onClick={onOpen}>Open Standard Header</Button>
+            <SideDrawer name="test2" open={open} toggleSideDrawerOpen={toggleSideDrawerOpen} size="md" header={<StandardDrawerHeader title="Drawer Header" onClose={toggleSideDrawerOpen} onBack={toggleSideDrawerOpen} />} footerButton={{
+      children: "Apply Changes",
+      variant: ENUM_BUTTON_VARIANTS.PRIMARY_BLUE_OUTLINE,
+      type: "submit",
+      onClick: () => {}
+    }}>
+                <Box>
+                    <Box w="100%" h="250px" mb="100px" bg="blue.100"></Box>
+                    <Box w="100%" h="250px" mb="100px" bg="blue.100"></Box>
+                    <Box w="100%" h="250px" bg="blue.100"></Box>
+                </Box>
+            </SideDrawer>
+        </>;
+}`,...(S=(w=a.parameters)==null?void 0:w.docs)==null?void 0:S.source}}};const Sr=["Default","CustomHeader","Scrollable"];export{s as CustomHeader,p as Default,a as Scrollable,Sr as __namedExportsOrder,wr as default};
